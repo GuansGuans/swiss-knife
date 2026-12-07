@@ -45,7 +45,7 @@
         "jbelien/phpstan-sarif-formatter": "^1.2",
         "kitloong/laravel-migrations-generator": "^7.4",
         "larastan/larastan": "^3.15",
-        "laravel-lang/common": "^6.9",
+        "laravel-lang/common": "^20.0",
         "laravel/boost": "^2.10",
         "laravel/doctor": "^0.1",
         "laravel/facade-documenter": "dev-main",
